@@ -1,0 +1,5 @@
+# structure prediction
+boltz==2.2.0
+cuequivariance-torch
+cuequivariance-ops-torch-cu12
+# geometry analysis needs no third-party packages

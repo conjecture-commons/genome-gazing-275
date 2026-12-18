@@ -37,7 +37,8 @@ TOOL_DIRS = {".git", ".venv", ".pytest_cache", ".ruff_cache", "__pycache__"}
 REQUIRED_KEYS = {"id", "title", "status", "date", "authors", "agents", "builds_on", "data"}
 OPTIONAL_KEYS = {"claims", "code"}
 STATUSES = {"proposed", "supported", "refuted", "inconclusive", "replicated"}
-AUTHOR_KEYS = {"name", "orcid", "affiliation"}
+AUTHOR_KEYS = {"name", "affiliation"}
+AUTHOR_OPTIONAL_KEYS = {"orcid"}
 AGENT_KEYS = {"model", "harness", "role"}
 REQUIRED_SECTIONS = ("Result", "Method", "Evidence", "Limitations", "Next steps")
 ORCID = re.compile(r"^\d{4}-\d{4}-\d{4}-\d{3}[\dX]$")
@@ -128,9 +129,16 @@ def check_people(authors: object, agents: object) -> list[str]:
         messages.append("authors must list at least one person")
     else:
         for person in authors:
-            if not isinstance(person, dict) or set(person) != AUTHOR_KEYS:
-                messages.append(f"each author needs exactly: {', '.join(sorted(AUTHOR_KEYS))}")
-            elif not ORCID.match(str(person["orcid"])):
+            if not isinstance(person, dict):
+                messages.append(f"each author needs: {', '.join(sorted(AUTHOR_KEYS))}")
+                continue
+            missing = AUTHOR_KEYS - person.keys()
+            unknown = person.keys() - AUTHOR_KEYS - AUTHOR_OPTIONAL_KEYS
+            if missing:
+                messages.append(f"each author needs: {', '.join(sorted(AUTHOR_KEYS))}")
+            if unknown:
+                messages.append(f"unknown author field: {', '.join(sorted(unknown))}")
+            if "orcid" in person and not ORCID.match(str(person["orcid"])):
                 messages.append(f"invalid ORCID iD {person['orcid']!r}")
     if not isinstance(agents, list):
         messages.append("agents must be a list (empty if no agent was used)")

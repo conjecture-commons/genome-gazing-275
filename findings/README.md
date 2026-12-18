@@ -10,7 +10,7 @@ One Markdown file per result, named `YYYY-MM-DD-short-slug.md`. Start from [TEMP
 | `title` | yes | One sentence stating the result. |
 | `status` | yes | `proposed`, `supported`, `refuted`, `inconclusive` or `replicated`. |
 | `date` | yes | Date of the result, `YYYY-MM-DD`. |
-| `authors` | yes | One or more people, each with `name`, `orcid` and `affiliation`. |
+| `authors` | yes | One or more people, each with `name` and `affiliation`, and optionally `orcid`. |
 | `agents` | yes | AI agents used, each with `model`, `harness` and `role`. Use `[]` if none. |
 | `builds_on` | yes | Ids of earlier findings this one depends on. Use `[]` if none. |
 | `data` | yes | Accessions, DOIs or URLs for every dataset used. |

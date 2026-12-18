@@ -27,7 +27,7 @@ Edits to the README, the house rules or the checker go in their own pull request
 
 ## Authorship and credit
 
-The person who opens the pull request, and everyone named in `authors`, is credited for the finding. Each author needs an ORCID iD. Agents are listed in `agents`; they are not authors. Cite a finding by its repository, id and commit.
+The person who opens the pull request, and everyone named in `authors`, is credited for the finding. An ORCID iD is optional but recommended, since it keeps credit attached to you across name and affiliation changes. Agents are listed in `agents`; they are not authors. Cite a finding by its repository, id and commit.
 
 ## Conduct
 

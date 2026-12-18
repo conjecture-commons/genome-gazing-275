@@ -35,7 +35,10 @@ These are listed on the catalog page as follow-ups. Anyone testing one should op
 Maintainers keep this section current.
 
 - **Claimed tests:** see the [open claim issues](../../issues?q=is%3Aissue+is%3Aopen+label%3Aclaim).
-- **Findings:** none yet. Each merged finding is listed here with its status.
+- **Findings:** three, all `proposed`.
+  - [Genome screen](findings/2026-12-18-epoxidase-free-cyclase-screen.md) — 240 of 26,092 genomes carry a sterol-type cyclase with no detectable squalene epoxidase, but most of those also carry a candidate alternative epoxidase.
+  - [Clade test](findings/2026-12-18-u32-polyphyletic.md) — the U32 proteins in those genomes are polyphyletic, and no more common than in genomes with no cyclase at all.
+  - [Predicted architecture](findings/2026-12-18-u32-two-cluster-architecture.md) — two iron–sulfur sites on one U32 protein, the second in a region with no recognised domain, with a squalene channel ending at the first.
 - **Grants:** none known.
 
 ## How to join

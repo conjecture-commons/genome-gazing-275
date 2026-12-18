@@ -5,7 +5,7 @@ status: proposed
 date: YYYY-MM-DD
 authors:
   - name: Full Name
-    orcid: 0000-0000-0000-0000
+    orcid: 0000-0000-0000-0000   # optional; omit the line if you have none
     affiliation: Institution
 agents: []
 builds_on: []

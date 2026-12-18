@@ -21,7 +21,7 @@ body:
     id: who
     attributes:
       label: Group and contact
-      description: Group name, institution, and an ORCID iD for the lead person.
+      description: Group name, institution, and a contact. An ORCID iD for the lead person is welcome but not required.
     validations:
       required: true
   - type: input

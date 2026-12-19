@@ -1,6 +1,6 @@
 ---
 id: 2026-12-18-u32-polyphyletic
-title: U32 proteins in epoxidase-free sterol-cyclase genomes are polyphyletic and no more common than in genomes with no cyclase at all
+title: U32 proteins sampled from genomes with a sterol-type cyclase and no detectable squalene epoxidase fall on multiple branches of the family tree
 status: proposed
 date: 2026-12-18
 authors:

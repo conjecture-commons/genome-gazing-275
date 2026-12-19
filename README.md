@@ -32,13 +32,13 @@ These are listed on the catalog page as follow-ups. Anyone testing one should op
 
 ## State of play
 
-Maintainers keep this section current.
+Three computational studies are complete. All three findings have `proposed` status. Whether these bacteria make sterols without O2 remains open.
+
+- [Genome screen](findings/2026-12-18-epoxidase-free-cyclase-screen.md) — Of 26,092 assemblies screened, 1,274 had a candidate sterol cyclase. In 240 of those, the screen found no recognizable squalene epoxidase. Incomplete assemblies and divergent enzymes could account for some apparent absences.
+- [U32 phylogeny](findings/2026-12-18-u32-polyphyletic.md) — After filtering by cyclase length, the screen detected a U32-family protein in 78.2% of assemblies without a detectable epoxidase and 46.2% of those with one. The rate was 56.2% in assemblies without a detectable cyclase. The sampled U32 proteins from the first group fell on several branches of the tree. The catalog's hypothesis concerns a specific branch, which this family-wide analysis did not test directly.
+- [Predicted protein structure](findings/2026-12-18-u32-two-cluster-architecture.md) — Models of one U32 protein suggest two possible iron–sulfur cluster sites and a pocket that could accommodate squalene. Binding and enzyme activity remain untested.
 
 - **Claimed tests:** see the [open claim issues](../../issues?q=is%3Aissue+is%3Aopen+label%3Aclaim).
-- **Findings:** three, all `proposed`.
-  - [Genome screen](findings/2026-12-18-epoxidase-free-cyclase-screen.md) — 240 of 26,092 genomes carry a sterol-type cyclase with no detectable squalene epoxidase, but most of those also carry a candidate alternative epoxidase.
-  - [Clade test](findings/2026-12-18-u32-polyphyletic.md) — the U32 proteins in those genomes are polyphyletic, and no more common than in genomes with no cyclase at all.
-  - [Predicted architecture](findings/2026-12-18-u32-two-cluster-architecture.md) — two iron–sulfur sites on one U32 protein, the second in a region with no recognised domain, with a squalene channel ending at the first.
 - **Grants:** none known.
 
 ## How to join

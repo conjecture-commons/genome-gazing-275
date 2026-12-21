@@ -32,7 +32,7 @@ These are listed on the catalog page as follow-ups. Anyone testing one should op
 
 ## State of play
 
-The genomic association is strongest for a particular group of U32 proteins. Whether any of these bacteria make a sterol without oxygen remains open. These computational findings have **proposed** status.
+The genomic association is strongest for a particular group of U32 proteins. Whether any of these bacteria make a sterol without oxygen remains open. The genome and structure findings are **proposed**. The RNA result is **inconclusive**.
 
 - The [genome screen](findings/2026-12-18-epoxidase-free-cyclase-screen.md) found candidate sterol cyclases in 1,274 of 26,092 assemblies. In 240 of those assemblies it found no recognizable conventional squalene epoxidase. Incomplete assemblies and divergent enzymes could account for some apparent absences.
 - The [family-wide tree](findings/2026-12-18-u32-polyphyletic.md) placed the sampled U32 proteins on several branches. After the cyclase length filter, the family occurred in 78.2% of assemblies without a detectable conventional epoxidase and 46.2% of those with one. For comparison, 56.2% of assemblies without a detectable cyclase contained a U32.
@@ -43,7 +43,8 @@ The genomic association is strongest for a particular group of U32 proteins. Whe
 The links below point to the submitted versions so the methods, code and evidence tables can be read together.
 
 - [Species comparison](https://github.com/conjecture-commons/genome-gazing-275/blob/6381d40502bb04c48470491a851505761cecf8bf/findings/2026-12-20-reference-u32-association.md) ([#12](https://github.com/conjecture-commons/genome-gazing-275/pull/12)). A close match to the U32 beside the reference cyclase occurred in 33 of 36 species representatives without a conventional epoxidase hit and 12 of 189 with one. The groups share few genera. Ancestry or ecology could explain some of the difference.
-- [Metal sites and squalene geometry](https://github.com/conjecture-commons/genome-gazing-275/blob/c63c0ebea18ebe2ccf71a9caa90f15f25f2e75df/findings/2026-12-20-u32-site-conservation.md) ([#13](https://github.com/conjecture-commons/genome-gazing-275/pull/13)). All 45 matches share eight residues at the two modeled sites. In one prediction an internal squalene double bond lay closest to iron. The reaction required for sterol ring formation occurs at an end of squalene. The model does not identify the reaction.
+- [Protein folds, metal sites and squalene geometry](https://github.com/conjecture-commons/genome-gazing-275/blob/7f6798eb3316cce5061d56304c2cc32cc93af73b/findings/2026-12-20-u32-site-conservation.md) ([#13](https://github.com/conjecture-commons/genome-gazing-275/pull/13)). All 45 matches share eight residues at the two modeled sites. In one prediction an internal squalene double bond lay closest to iron. The reaction required for sterol ring formation occurs at an end of squalene. The fold also resembles proteins that modify RNA. These models do not identify the reaction.
+- [Community RNA](https://github.com/conjecture-commons/genome-gazing-275/blob/a152927880fc58db2ff6de712cb47c47456b0057/findings/2026-12-20-u32-environmental-rna.md) ([#16](https://github.com/conjecture-commons/genome-gazing-275/pull/16)). At Zodletone Spring, four pairs of reads matched U32 and three matched a candidate cyclase. They covered short regions. No pair passed the filters for either gene in the Rantoul controls. These data cannot establish coordinated expression.
 
 The [reference correction](https://github.com/conjecture-commons/genome-gazing-275/pull/14) documents the 425-residue translation and one sequence that appeared under two labels in the original tree. These changes leave the main question open.
 

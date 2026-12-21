@@ -32,11 +32,20 @@ These are listed on the catalog page as follow-ups. Anyone testing one should op
 
 ## State of play
 
-Three computational studies are complete. All three findings have `proposed` status. Whether these bacteria make sterols without O2 remains open.
+The genomic association is strongest for a particular group of U32 proteins. Whether any of these bacteria make a sterol without oxygen remains open. These computational findings have **proposed** status.
 
-- [Genome screen](findings/2026-12-18-epoxidase-free-cyclase-screen.md) — Of 26,092 assemblies screened, 1,274 had a candidate sterol cyclase. In 240 of those, the screen found no recognizable squalene epoxidase. Incomplete assemblies and divergent enzymes could account for some apparent absences.
-- [U32 phylogeny](findings/2026-12-18-u32-polyphyletic.md) — After filtering by cyclase length, the screen detected a U32-family protein in 78.2% of assemblies without a detectable epoxidase and 46.2% of those with one. The rate was 56.2% in assemblies without a detectable cyclase. The sampled U32 proteins from the first group fell on several branches of the tree. The catalog's hypothesis concerns a specific branch, which this family-wide analysis did not test directly.
-- [Predicted protein structure](findings/2026-12-18-u32-two-cluster-architecture.md) — Models of one U32 protein suggest two possible iron–sulfur cluster sites and a pocket that could accommodate squalene. Binding and enzyme activity remain untested.
+- The [genome screen](findings/2026-12-18-epoxidase-free-cyclase-screen.md) found candidate sterol cyclases in 1,274 of 26,092 assemblies. In 240 of those assemblies it found no recognizable conventional squalene epoxidase. Incomplete assemblies and divergent enzymes could account for some apparent absences.
+- The [family-wide tree](findings/2026-12-18-u32-polyphyletic.md) placed the sampled U32 proteins on several branches. After the cyclase length filter, the family occurred in 78.2% of assemblies without a detectable conventional epoxidase and 46.2% of those with one. For comparison, 56.2% of assemblies without a detectable cyclase contained a U32.
+- A [structure prediction](findings/2026-12-18-u32-two-cluster-architecture.md) suggested two possible iron–sulfur sites and a channel that accommodated squalene in one model. Binding remains untested.
+
+### Follow-up on the specific U32
+
+The links below point to the submitted versions so the methods, code and evidence tables can be read together.
+
+- [Species comparison](https://github.com/conjecture-commons/genome-gazing-275/blob/6e7323f8f1d4903d03fa7a58875a0a9bce6db344/findings/2026-12-20-reference-u32-association.md) ([#12](https://github.com/conjecture-commons/genome-gazing-275/pull/12)). A close match to the U32 beside the reference cyclase occurred in 33 of 36 species representatives without a conventional epoxidase hit and 12 of 189 with one. The groups share few genera. Ancestry or ecology could explain some of the difference.
+- [Metal sites and squalene geometry](https://github.com/conjecture-commons/genome-gazing-275/blob/7072bd8628b5aac36d5603aae0fcb10825f08678/findings/2026-12-20-u32-site-conservation.md) ([#13](https://github.com/conjecture-commons/genome-gazing-275/pull/13)). All 45 matches share eight residues at the two modeled sites. In one prediction an internal squalene double bond lay closest to iron. The reaction required for sterol ring formation occurs at an end of squalene. The model does not identify the reaction.
+
+The [reference correction](https://github.com/conjecture-commons/genome-gazing-275/pull/14) documents the 425-residue translation and one sequence that appeared under two labels in the original tree. These changes leave the main question open.
 
 - **Claimed tests:** see the [open claim issues](../../issues?q=is%3Aissue+is%3Aopen+label%3Aclaim).
 - **Grants:** none known.

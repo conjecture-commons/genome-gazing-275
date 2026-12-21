@@ -20,6 +20,7 @@ data:
   - analyses/2026-12-21-epoxidase-cyclase-fusions/annotations.tsv
   - analyses/2026-12-21-epoxidase-cyclase-fusions/family_check.tsv
   - analyses/2026-12-21-epoxidase-cyclase-fusions/junction.tsv
+  - analyses/2026-12-21-epoxidase-cyclase-fusions/quality.tsv
   - https://www.ncbi.nlm.nih.gov/sra/SRR5189948
 code: analyses/2026-12-21-epoxidase-cyclase-fusions/
 ---
@@ -37,7 +38,7 @@ We used a [fixed panel](https://github.com/conjecture-commons/genome-gazing-275/
 ## Evidence
 
 - [Gene predictions](../analyses/2026-12-21-epoxidase-cyclase-fusions/dual.tsv) span both domains in all 30 cases. Public [annotations](../analyses/2026-12-21-epoxidase-cyclase-fusions/annotations.tsv) match 18 exactly and span two more with different starts. Ten had no available annotation file.
-- For GCA_964478315.1, [source reads](../analyses/2026-12-21-epoxidase-cyclase-fusions/junction.tsv) support DNA continuity. One 302-base alignment crosses the entire estimated 204-base linker with six differences and no gap. At every position at least two distinct sequencing spots span the cut with 25 or more aligned bases on either side.
+- For GCA_964478315.1, [source reads](../analyses/2026-12-21-epoxidase-cyclase-fusions/junction.tsv) support DNA continuity. One 302-base alignment crosses the entire estimated 204-base linker with six differences and no gap. At every position at least two distinct sequencing spots span the cut with 25 or more aligned bases on either side. At each of the 204 bases, at least five distinct spots [agree with the assembly at Q20 or better](../analyses/2026-12-21-epoxidase-cyclase-fusions/quality.tsv). One position also has a Q20 disagreement.
 - Counting only cases where the strongest epoxidase and strongest cyclase coincide would miss three fusions in the group without a close U32 match. The [panel](../analyses/2026-12-21-epoxidase-cyclase-fusions/panel.tsv) records both definitions.
 
 ## Limitations

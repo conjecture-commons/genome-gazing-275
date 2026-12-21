@@ -35,3 +35,14 @@ cmp junction.tsv "$O/junction.tsv"
 The interval on CAYZID010000359.1 is defined in coding orientation from the reverse strand gene at 81–3629 (one-based inclusive genomic coordinates). Local BLOSUM62 alignments to the separate predicted proteins c145_12 and c107_12 of GCA_964491625.1, with gap costs 11 and 1, end at amino acid 409 and start at 478 respectively. The intervening DNA spans offsets [1227, 1431) in zero-based coordinates. This estimates a linker, with no assumption about a precise protein boundary.
 
 After a short-read screen against the coding sequence, each read was placed separately against the entire assembly. We required a primary alignment with mapping quality ≥30, ≥97% matching alignment columns and ≥85% of the query aligned. The table lists overlapping placements. Only ungapped alignments with at least 25 bases on both sides count for each cut. Distinct read starts and sequencing spots are counted separately to guard against duplicated mates. Other organisms in the community can share the sequence. A complete run covers only one library from a mixed sample.
+
+## Base agreement
+
+Use the same extracted FASTQ files and Python environment to compare overlapping read bases with the assembly.
+
+```sh
+python3 quality.py "$D/genomes" "$O" "$O/quality.tsv"
+cmp quality.tsv "$O/quality.tsv"
+```
+
+For each placement in junction.tsv the script orients the read and its quality scores to the coding strand. It requires a unique best ungapped offset consistent with the reported edit count. Each position counts distinct SRA spot IDs with a matching or differing base at Phred quality ≥20. A spot can contribute to both columns if its mates disagree. These counts use every aligned base at the position. The spanning test above imposes additional flanks.

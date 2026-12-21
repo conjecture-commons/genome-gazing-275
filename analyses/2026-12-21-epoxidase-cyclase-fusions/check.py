@@ -67,3 +67,11 @@ for key in ["spot", "start"]:
 print(
     "full interval", span(left, right), "gapped or low quality", len(reads) - len(good)
 )
+quality = rows("quality.tsv")
+assert [int(x["offset"]) for x in quality] == list(range(left, right))
+print(
+    "minimum matching Q20 spots",
+    min(int(x["agree_q20"]) for x in quality),
+    "differing Q20 spot-base calls",
+    sum(int(x["disagree_q20"]) for x in quality),
+)

@@ -35,7 +35,7 @@ def chart(out: Path) -> None:
                 "linked",
                 "u32",
                 "How often is U32 within six gene positions of the cyclase?",
-                "Only species representatives with a U32 match",
+                "Highest-scoring cyclase in each representative with a U32 match",
             ),
         ]
     ):
@@ -60,7 +60,7 @@ def chart(out: Path) -> None:
             ]
     svg += [
         '<path d="M28 180H872" stroke="#bdccca"/>',
-        '<text x="28" y="380" font-size="16" fill="#405c63">All other U32–cyclase pairs were on separate fragments. Their true distances are unknown.</text>',
+        '<text x="28" y="380" font-size="16" fill="#405c63">Other top hits lay on separate fragments. Counting any qualifying cyclase adds one linked pair.</text>',
         "</g></svg>",
     ]
     out.write_text("\n".join(svg) + "\n")

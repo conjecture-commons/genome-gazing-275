@@ -21,6 +21,9 @@ data:
   - analyses/2026-12-20-reference-u32-association/references.sha256
   - analyses/2026-12-18-u32-two-cluster-architecture/u32_sf4_squalene.yaml
   - analyses/2026-12-20-u32-site-conservation/offsets.tsv
+  - analyses/2026-12-20-u32-site-conservation/controls.tsv
+  - analyses/2026-12-20-u32-site-conservation/backbones.tsv
+  - https://doi.org/10.1093/nar/gki524
   - https://doi.org/10.1128/mBio.01319-19
   - https://doi.org/10.1073/pnas.2321242121
 code: analyses/2026-12-20-u32-site-conservation/
@@ -43,6 +46,8 @@ We aligned the 45 distinct sequences with PyFAMSA 0.7.0 using two guide trees. W
 **Where the substrate sits.** The sterol pathway requires an epoxide at an end of squalene. In the model, an internal double bond is closest to an iron of the first cluster. The nearest carbon of that bond lies 4.461 Å away. The two end double bonds lie 6.626 and 13.408 Å away by the same measure. [Bond distances](../analyses/2026-12-20-u32-site-conservation/alkenes.tsv) · [Metal contacts](../analyses/2026-12-20-u32-site-conservation/coordination.tsv)
 
 ![Distances from the six squalene double bonds to the closest iron at the first site](../analyses/2026-12-20-u32-site-conservation/distances.svg)
+
+**Does the fold point to one reaction?** We used TM-align to compare the predicted bacterial protein with four AlphaFold DB models. Higher scores mean a closer structural match. On the same 425-residue scale, the score for UbiU (0.563) was close to those of two proteins involved in RNA modification, RlhA (0.559) and TrhP (0.557). UbiV scored 0.488. Reversing the input order, using the ligand-free model and filtering lower-confidence control residues left the same broad pattern. Overall shape alone cannot identify the substrate. [All comparisons](../analyses/2026-12-20-u32-site-conservation/folds.tsv) · [Control models](../analyses/2026-12-20-u32-site-conservation/controls.tsv)
 
 ## Limitations
 

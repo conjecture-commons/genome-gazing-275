@@ -1,0 +1,5 @@
+protein	accession	model	url	length	model_sha256
+UbiU	P45527	AF-P45527-F1	https://alphafold.ebi.ac.uk/files/AF-P45527-F1-model_v6.pdb	331	ca1286bdf52d5b1ca0f2e7c7dba64b6874e0ad585485ba760f907e32aa165cb3
+UbiV	P45475	AF-P45475-F1	https://alphafold.ebi.ac.uk/files/AF-P45475-F1-model_v6.pdb	292	7e725134928bb5c909145f8affde760de46538af1c792e84976432209d282f62
+TrhP	P76403	AF-P76403-F1	https://alphafold.ebi.ac.uk/files/AF-P76403-F1-model_v6.pdb	453	a7be3e0094d016652da148d9c496e9864a35091581059b8a143c41309affdc5f
+RlhA	P76104	AF-P76104-F1	https://alphafold.ebi.ac.uk/files/AF-P76104-F1-model_v6.pdb	653	f2e843afd49f52ed7e5f0b1be7f64647276c24bcb8fb58e76681af3d9a2ecf2f

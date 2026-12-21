@@ -1,0 +1,5 @@
+# Python 3.12. The association analysis uv.lock also locks these dependencies.
+biopython==1.89
+numpy==2.5.5
+pyfamsa==0.7.0
+scoring-matrices==0.3.5

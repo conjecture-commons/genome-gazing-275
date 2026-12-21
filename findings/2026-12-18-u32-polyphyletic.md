@@ -11,6 +11,9 @@ agents:
   - model: Claude
     harness: Claude Code
     role: assembled the sequence set, built the tree, drafted this finding for author review
+  - model: GPT-6
+    harness: Codex
+    role: Checked the reference translation and identified duplicate labels in the original tree input
 builds_on:
   - 2026-12-18-epoxidase-free-cyclase-screen
 claims: [2]
@@ -34,11 +37,11 @@ code: analyses/2026-12-18-u32-polyphyletic/
 
 ## Result
 
-In a phylogeny of 573 U32-family sequences placed against twelve published reference proteins, the U32 proteins from epoxidase-free sterol-cyclase genomes do not form a clade. Their most recent common ancestor subtends the entire tree, they occupy nine separate clades covering only 64 of 120 members, and their mean pairwise distance to each other exceeds their distance to U32 proteins from genomes that do have an epoxidase. A U32 protein is also present in 56.2% of genomes with no cyclase at all, so family-level presence carries little information.
+In a phylogeny of 573 U32-family entries including twelve published reference proteins, the U32 proteins from epoxidase-free sterol-cyclase genomes do not form a clade. Their most recent common ancestor subtends the entire tree, they occupy nine separate clades covering only 64 of 120 members, and their mean pairwise distance to each other exceeds their distance to U32 proteins from genomes that do have an epoxidase. A U32 protein is also present in 56.2% of genomes with no cyclase at all, so family-level presence carries little information.
 
 ## Method
 
-Sequences were taken from the screen in the finding this builds on. Three groups were sampled after removing near-duplicates: 120 U32 proteins from sterol-cyclase genomes lacking an epoxidase, 220 from sterol-cyclase genomes with one, and 220 from genomes with no cyclase, together with the U32 protein from the complete carrier genome GCA_963677705.1.
+Sequences were taken from the screen in the finding this builds on. Three groups were sampled after removing near-duplicates: 120 U32 proteins from sterol-cyclase genomes lacking an epoxidase, 220 from sterol-cyclase genomes with one, and 220 from genomes with no cyclase, together with the U32 protein from the complete carrier genome GCA_963677705.1. That reference was also present in the first group. Including the subfamily anchors, the tree has 573 tips representing 572 distinct amino acid sequences. The reported tree statistics retain the original labels. See the [reference check](../analyses/2026-12-18-u32-polyphyletic/reference_check.tsv), reproduced with `python3 reference_check.py phylo_input.faa reference_check.tsv` from the analysis directory.
 
 Twelve reference proteins anchor the named subfamilies: the four characterized Escherichia coli paralogs UbiU, UbiV, TrhP and RlhA; the representatives used by Pelosi et al. 2019 for the six unnamed subfamilies of Kimura et al. 2017; and the two collagenase-annotated proteins PrtC from Porphyromonas gingivalis and HP0169 from Helicobacter pylori. Three of the subfamily representatives are deleted TrEMBL entries and were retrieved from the UniProt unisave archive at version 1.
 
@@ -54,7 +57,7 @@ Mean patristic distances are 3.211 within the epoxidase-free group, 1.549 within
 
 A U32 protein occurs in 165 of 211 length-filtered sterol-cyclase genomes lacking an epoxidase (78.2%), in 448 of 970 with one (46.2%), and in 13,013 of 23,141 genomes with no cyclase at all (56.2%).
 
-The U32 protein on GCA_963677705.1 is an outlier even within this set: its nearest reference, PepU32#5, sits at a patristic distance of 4.217, beyond any within-group mean. It is 426 aa with a PF01136 match of only 41.8 bits spanning residues 33 to 189, no DUF3656 and no Peptidase_U32_C domain.
+The U32 protein on GCA_963677705.1 is an outlier even within this set: its nearest reference, PepU32#5, sits at a patristic distance of 4.217, beyond any within-group mean. It is 425 aa with a PF01136 match of only 41.8 bits spanning residues 33 to 189, no DUF3656 and no Peptidase_U32_C domain.
 
 ## Limitations
 

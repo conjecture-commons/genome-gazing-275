@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 562" width="960" height="562" role="img" aria-labelledby="title desc">
+<title id="title">RNA matches cover short portions of the two candidate genes</title>
+<desc id="desc">Positions covered after mapping against each study’s deposited genomes. Numbers are counts of pairs and distinct spans. The summary table gives exact values.</desc>
+<rect width="960" height="562" fill="#fbfaf6"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="24" y="34" font-size="24" font-weight="700" fill="#152f38" text-anchor="start">Where the RNA reads match</text>
+<text x="24" y="60" font-size="16" font-weight="400" fill="#465f68" text-anchor="start">Each gray bar spans a full predicted gene. Color marks positions covered by at least one matching read.</text>
+<text x="24" y="99" font-size="15" font-weight="700" fill="#152f38" text-anchor="start">Study and sample</text>
+<text x="192" y="99" font-size="15" font-weight="700" fill="#152f38" text-anchor="start">RNA library</text>
+<text x="340" y="99" font-size="17" font-weight="700" fill="#067569" text-anchor="start">U32</text>
+<text x="622" y="99" font-size="14" font-weight="700" fill="#465f68" text-anchor="end">Pairs / spans</text>
+<text x="644" y="99" font-size="17" font-weight="700" fill="#935123" text-anchor="start">Cyclase</text>
+<text x="926" y="99" font-size="14" font-weight="700" fill="#465f68" text-anchor="end">Pairs / spans</text>
+<rect x="24.00" y="110" width="906.00" height="1" fill="#B4C5C5"/>
+<text x="24" y="138" font-size="14" font-weight="700" fill="#152f38" text-anchor="start">Zodletone · Morning</text>
+<text x="192" y="138" font-size="14" font-weight="400" fill="#152f38" text-anchor="start">SRR13391606</text>
+<rect x="340.00" y="126" width="202.00" height="13" fill="#DCE4E2"/>
+<text x="622" y="138" font-size="15" font-weight="400" fill="#152f38" text-anchor="end">0 / 0</text>
+<rect x="644.00" y="126" width="202.00" height="13" fill="#DCE4E2"/>
+<rect x="786.62" y="126" width="13.33" height="13" fill="#935123"/>
+<text x="926" y="138" font-size="15" font-weight="700" fill="#152f38" text-anchor="end">2 / 1</text>
+<text x="24" y="171" font-size="14" font-weight="700" fill="#152f38" text-anchor="start">Zodletone · Afternoon</text>
+<text x="192" y="171" font-size="14" font-weight="400" fill="#152f38" text-anchor="start">SRR13391605</text>
+<rect x="340.00" y="159" width="202.00" height="13" fill="#DCE4E2"/>
+<text x="622" y="171" font-size="15" font-weight="400" fill="#152f38" text-anchor="end">0 / 0</text>
+<rect x="644.00" y="159" width="202.00" height="13" fill="#DCE4E2"/>
+<text x="926" y="171" font-size="15" font-weight="400" fill="#152f38" text-anchor="end">0 / 0</text>
+<text x="24" y="204" font-size="14" font-weight="700" fill="#152f38" text-anchor="start">Zodletone · Evening</text>
+<text x="192" y="204" font-size="14" font-weight="400" fill="#152f38" text-anchor="start">SRR13391604</text>
+<rect x="340.00" y="192" width="202.00" height="13" fill="#DCE4E2"/>
+<rect x="376.19" y="192" width="56.19" height="13" fill="#067569"/>
+<text x="622" y="204" font-size="15" font-weight="700" fill="#152f38" text-anchor="end">4 / 2</text>
+<rect x="644.00" y="192" width="202.00" height="13" fill="#DCE4E2"/>
+<rect x="783.84" y="192" width="17.50" height="13" fill="#935123"/>
+<text x="926" y="204" font-size="15" font-weight="700" fill="#152f38" text-anchor="end">1 / 1</text>
+<rect x="24.00" y="220" width="906.00" height="1" fill="#CFDAD9"/>
+<text x="24" y="250" font-size="14" font-weight="700" fill="#152f38" text-anchor="start">Rantoul 29 · rep. 1</text>
+<text x="192" y="250" font-size="14" font-weight="400" fill="#152f38" text-anchor="start">SRR11414102</text>
+<rect x="340.00" y="238" width="202.00" height="13" fill="#DCE4E2"/>
+<text x="622" y="250" font-size="15" font-weight="400" fill="#152f38" text-anchor="end">0 / 0</text>
+<rect x="644.00" y="238" width="202.00" height="13" fill="#DCE4E2"/>
+<text x="926" y="250" font-size="15" font-weight="400" fill="#152f38" text-anchor="end">0 / 0</text>
+<text x="24" y="283" font-size="14" font-weight="700" fill="#152f38" text-anchor="start">Rantoul 29 · rep. 2</text>
+<text x="192" y="283" font-size="14" font-weight="400" fill="#152f38" text-anchor="start">SRR11414101</text>
+<rect x="340.00" y="271" width="202.00" height="13" fill="#DCE4E2"/>
+<text x="622" y="283" font-size="15" font-weight="400" fill="#152f38" text-anchor="end">0 / 0</text>
+<rect x="644.00" y="271" width="202.00" height="13" fill="#DCE4E2"/>
+<text x="926" y="283" font-size="15" font-weight="400" fill="#152f38" text-anchor="end">0 / 0</text>
+<rect x="24.00" y="299" width="906.00" height="1" fill="#CFDAD9"/>
+<text x="24" y="329" font-size="14" font-weight="700" fill="#152f38" text-anchor="start">Rantoul 95 · rep. 1</text>
+<text x="192" y="329" font-size="14" font-weight="400" fill="#152f38" text-anchor="start">SRR11414102</text>
+<rect x="340.00" y="317" width="202.00" height="13" fill="#DCE4E2"/>
+<text x="622" y="329" font-size="15" font-weight="400" fill="#152f38" text-anchor="end">0 / 0</text>
+<rect x="644.00" y="317" width="202.00" height="13" fill="#DCE4E2"/>
+<text x="926" y="329" font-size="15" font-weight="400" fill="#152f38" text-anchor="end">0 / 0</text>
+<text x="24" y="362" font-size="14" font-weight="700" fill="#152f38" text-anchor="start">Rantoul 95 · rep. 2</text>
+<text x="192" y="362" font-size="14" font-weight="400" fill="#152f38" text-anchor="start">SRR11414101</text>
+<rect x="340.00" y="350" width="202.00" height="13" fill="#DCE4E2"/>
+<text x="622" y="362" font-size="15" font-weight="400" fill="#152f38" text-anchor="end">0 / 0</text>
+<rect x="644.00" y="350" width="202.00" height="13" fill="#DCE4E2"/>
+<text x="926" y="362" font-size="15" font-weight="400" fill="#152f38" text-anchor="end">0 / 0</text>
+<rect x="24.00" y="378" width="906.00" height="1" fill="#CFDAD9"/>
+<text x="24" y="408" font-size="14" font-weight="700" fill="#152f38" text-anchor="start">Rantoul 96* · rep. 1</text>
+<text x="192" y="408" font-size="14" font-weight="400" fill="#152f38" text-anchor="start">SRR11414102</text>
+<rect x="340.00" y="396" width="202.00" height="13" fill="#DCE4E2"/>
+<text x="622" y="408" font-size="15" font-weight="400" fill="#152f38" text-anchor="end">0 / 0</text>
+<rect x="644.00" y="396" width="202.00" height="13" fill="#DCE4E2"/>
+<text x="926" y="408" font-size="15" font-weight="400" fill="#152f38" text-anchor="end">0 / 0</text>
+<text x="24" y="441" font-size="14" font-weight="700" fill="#152f38" text-anchor="start">Rantoul 96* · rep. 2</text>
+<text x="192" y="441" font-size="14" font-weight="400" fill="#152f38" text-anchor="start">SRR11414101</text>
+<rect x="340.00" y="429" width="202.00" height="13" fill="#DCE4E2"/>
+<text x="622" y="441" font-size="15" font-weight="400" fill="#152f38" text-anchor="end">0 / 0</text>
+<rect x="644.00" y="429" width="202.00" height="13" fill="#DCE4E2"/>
+<text x="926" y="441" font-size="15" font-weight="400" fill="#152f38" text-anchor="end">0 / 0</text>
+<rect x="24.00" y="457" width="906.00" height="1" fill="#CFDAD9"/>
+<text x="24" y="496" font-size="15" font-weight="400" fill="#465f68" text-anchor="start">A span counts one distinct set of outer coordinates for the qualifying reads in a pair.</text>
+<text x="24" y="520" font-size="15" font-weight="400" fill="#465f68" text-anchor="start">Equal spans can reflect duplicate reads. A zero means no match passed the filters in that library.</text>
+<text x="24" y="544" font-size="14" font-weight="400" fill="#465f68" text-anchor="start">* Rantoul 96 is an additional genome from the same study, outside the original group of 33.</text>
+</g></svg>

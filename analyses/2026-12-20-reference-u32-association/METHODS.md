@@ -18,6 +18,7 @@ P=.venv/bin/python
 "$P" summarize.py "$D"
 "$P" relatives.py "$D"
 "$P" context.py
+"$P" cyclases.py
 "$P" origins.py
 "$P" plot.py "$D/association.svg"
 for t in carriers.tsv summary.tsv same_species.tsv association.svg
@@ -37,6 +38,8 @@ cmp calls.tsv "$D/calls.tsv"
 "$P" summarize.py "$D" --calls "$D/calls.tsv"
 "$P" context.py --work "$D" --out "$D"
 cmp context.tsv "$D/context.tsv"
+"$P" cyclases.py --work "$D" --out "$D"
+cmp cyclases.tsv "$D/cyclases.tsv"
 "$P" fetch.py "$D/genomes" --panel relatives.tsv
 "$P" screen.py "$D" --panel relatives.tsv --output "$D/relative_calls.tsv" --workers 4
 cmp relative_calls.tsv "$D/relative_calls.tsv"
@@ -67,6 +70,8 @@ Two single-sequence searches used `phmmer` with a fixed effective database size 
 [summarize.py](summarize.py) reports both SE groups at the primary cutoff and repeats the count at 350, 500 and 600 bits. The `restrict` rows omit the seed genus, cyclases shorter than 550 residues and estimated contamination above 5%. This gives 22/24 versus 11/166. The overlapping-genera rows are the only groups that permit within-genus comparisons. Both contain zero matches. A blank gap means the distance was unavailable. A zero profile score encodes no reported hit when none passed the search reporting threshold.
 
 [context.py](context.py) counted an observed link when U32 and cyclase gene indices differed by at most six on one contig. No pair on the same contig was more distant. For split pairs, an optimistic lower bound on the number of steps is one plus the smaller flanking gene count on each contig, summed across the two contigs. This assumes a simple join with no overlaps, rearrangements or changed gene calls. At most four more pairs without the conventional epoxidase and six more with it could then be within six positions. The conditional ranges are 26–30 of 33 and 1–7 of 12. The figure shows observations only. In possible fusions we recorded the best domains' amino acid coordinates to distinguish two different matches from overlapping scores.
+
+[cyclases.py](cyclases.py) checked every reported cyclase-profile hit in the 45 assemblies with U32 matches. In GCA_964346625.1 the top match scored 196.8 bits. A second match on CAYFWA010000255.1 scored 166.2 bits, carried the DCTAE motif and lay two gene positions from U32. No other assembly in this subset had two hits passing both criteria. The adjacent 476-residue prediction on PMJO01000067.1 begins at base 3 and scored only 52.6 bits. We retained the same 100-bit cutoff throughout. Counting any passing hit gave 27/33 versus 1/12. A different gene call could alter that sensitivity check.
 
 ## Additional assemblies and sample provenance
 

@@ -1,0 +1,10 @@
+acc	assembly	biosample	project	country	source	category
+GCA_988139075.1	MFD15113.bin.c.74	SAMEA123323866	PRJEB114667	Denmark	metagenome	derived from metagenome
+GCA_988139945.1	MFD15113.bin.c.13	SAMEA123323814	PRJEB114667	Denmark	metagenome	derived from metagenome
+GCA_988140185.1	MFD15113.bin.c.61	SAMEA123323854	PRJEB114667	Denmark	metagenome	derived from metagenome
+GCA_963753345.1	MFD03726.bin.1.27	SAMEA114814533	PRJEB58634	Denmark	sediment	derived from metagenome
+GCA_003165595.1	20120800_E1D	SAMN08180087	PRJNA386568	Sweden: Stordalen Mire	permafrost active layer soil	derived from metagenome
+GCA_963729895.1	MFD03044.bin.1.58	SAMEA114813790	PRJEB58634	Denmark	sediment	derived from metagenome
+GCA_062037161.1	ASM62037161v1	SAMN60611349	PRJNA1468976	Sweden: Varmland, Norra Romyren	Peat	derived from metagenome
+GCA_988138135.1	MFD15113.bin.2.33	SAMEA123323625	PRJEB114667	Denmark	metagenome	derived from metagenome
+GCA_062037971.1	ASM62037971v1	SAMN60609991	PRJNA1468976	Sweden: Varmland, Bjorsmossen	Peat	derived from metagenome

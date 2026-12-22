@@ -1,0 +1,84 @@
+acc	num	id	identity	qcov	tcov	e	bits	name
+GCA_988139075.1	132	Q50570	22.900	0.896	0.909	6.767E-17	86	F420-dependent formate dehydrogenase subunit beta
+GCA_988139075.1	640	Q8U0Z8	51.400	0.912	0.802	4.669E-44	159	Probable membrane-bound hydrogenase subunit mbhJ
+GCA_988139075.1	642	Q8U0Z6	38.100	0.983	0.869	4.761E-74	257	Membrane-bound hydrogenase subunit alpha
+GCA_988139075.1	643	Q8PU60	34.600	0.772	0.588	8.475E-11	62	F(420)H(2) dehydrogenase subunit I
+GCA_988139075.1	674	Q8U0Z8	42.000	0.594	0.898	4.263E-32	130	Probable membrane-bound hydrogenase subunit mbhJ
+GCA_988139075.1	675	Q8U0Z6	26.900	0.737	0.852	2.702E-27	121	Membrane-bound hydrogenase subunit alpha
+GCA_988139075.1	723	P37369	58.600	0.990	0.995	3.042E-72	243	Superoxide dismutase [Fe]
+GCA_988139075.1	889	P77968	40.200	0.781	0.965	3.874E-40	153	Superoxide dismutase [Fe]
+GCA_988139075.1	945	B9JKI5	81.700	0.983	0.971	0.000E+00	1250	Catalase-peroxidase
+GCA_988139075.1	1453	O32034	34.600	0.998	0.960	2.086E-60	219	tRNA hydroxylation protein P1
+GCA_988139075.1	1454	P48384	38.200	0.586	0.581	5.697E-17	82	Thioredoxin M-type, chloroplastic
+GCA_988139075.1	1455	O34758	34.700	0.858	0.950	1.172E-40	160	Endolytic murein transglycosylase
+GCA_988139075.1	1458	Q59051	24.400	0.810	0.867	1.069E-25	116	Uncharacterized protease MJ1657
+GCA_988139075.1	1459	Q55D85	37.900	0.965	0.912	2.686E-142	469	Cycloartenol synthase
+GCA_988139075.1	1464	Q8XVQ4	40.300	0.650	0.842	4.486E-37	147	Biosynthetic peptidoglycan transglycosylase
+GCA_988139075.1	1465	P25197	32.500	0.980	0.964	3.143E-139	475	Nodulation protein NolG
+GCA_988139075.1	1630	D9PU00	27.400	0.665	0.717	4.910E-20	100	Fumarate reductase (CoM/CoB) subunit A
+GCA_988139075.1	1916	Q8U194	48.600	0.961	0.968	7.822E-81	273	Sulfide dehydrogenase subunit beta
+GCA_988139075.1	1917	Q8U195	52.600	0.946	0.945	1.350E-133	435	Sulfide dehydrogenase subunit alpha
+GCA_988139075.1	2016	P31108	63.500	1.000	1.000	2.276E-85	281	Superoxide dismutase [Fe]
+GCA_988139075.1	2027	Q39Z26	34.600	0.767	0.812	2.796E-30	126	Protoheme IX farnesyltransferase
+GCA_988139075.1	2028	Q04441	28.700	0.954	0.857	1.498E-27	118	Cytochrome c oxidase subunit 2
+GCA_988139075.1	2030	Q04442	31.000	0.940	0.859	4.228E-16	81	Cytochrome c oxidase subunit 3
+GCA_988139075.1	2031	P50676	40.400	0.952	0.942	1.820E-131	432	Cytochrome c oxidase subunit 1
+GCA_988139075.1	2034	Q08257	50.400	0.997	0.976	1.020E-103	341	Zeta-crystallin
+GCA_988139075.1	2035	P00203	44.400	0.984	1.000	1.717E-11	61	Ferredoxin
+GCA_988139075.1	2036	Q8KEA4	43.700	0.762	0.950	3.194E-26	107	Thioredoxin 1
+GCA_988139075.1	2037	Q9Z8M4	53.700	0.959	0.987	9.253E-100	329	Thioredoxin reductase
+GCA_988139075.1	3055	Q46508	51.600	1.000	0.997	3.620E-185	591	NADP-reducing hydrogenase subunit HndD
+GCA_988139075.1	3057	Q46505	40.500	0.948	0.994	2.534E-36	138	NADP-reducing hydrogenase subunit HndA
+GCA_988139075.1	3488	Q96XT4	43.600	0.938	0.957	2.431E-64	225	2-oxoacid:ferredoxin oxidoreductase 2, subunit beta
+GCA_988139075.1	3489	P72578	30.800	0.979	0.970	5.206E-71	256	2-oxoacid:ferredoxin oxidoreductase subunit alpha
+GCA_988139945.1	400	O84101	52.400	0.975	0.984	2.650E-96	319	Thioredoxin reductase
+GCA_988139945.1	401	Q8KEA4	43.700	0.814	0.950	1.505E-25	104	Thioredoxin 1
+GCA_988139945.1	402	P29604	55.700	0.968	0.983	1.989E-13	66	Ferredoxin
+GCA_988139945.1	403	Q08257	49.500	0.997	0.976	4.451E-99	327	Zeta-crystallin
+GCA_988139945.1	406	P98005	40.700	0.952	0.664	1.057E-129	427	Cytochrome c oxidase polypeptide I+III
+GCA_988139945.1	407	Q9AEL8	30.500	0.940	0.873	1.711E-14	76	Cytochrome c oxidase subunit 3
+GCA_988139945.1	409	Q04441	29.300	0.954	0.857	2.816E-31	129	Cytochrome c oxidase subunit 2
+GCA_988139945.1	410	Q39Z26	35.700	0.638	0.683	3.278E-29	123	Protoheme IX farnesyltransferase
+GCA_988139945.1	888	P37369	58.800	0.995	1.000	2.219E-72	243	Superoxide dismutase [Fe]
+GCA_988139945.1	1155	B7L1M9	54.900	0.972	0.965	1.490E-187	596	Potassium-transporting ATPase potassium-binding subunit
+GCA_988139945.1	1156	Q93MV5	64.900	0.980	0.978	2.644E-267	834	Potassium-transporting ATPase ATP-binding subunit
+GCA_988139945.1	1157	B9K2I1	44.500	0.974	0.969	1.290E-40	152	Potassium-transporting ATPase KdpC subunit
+GCA_988139945.1	1159	P21865	37.200	0.989	0.985	2.091E-156	521	Sensor protein KdpD
+GCA_988139945.1	1160	P21866	53.100	0.957	0.978	5.890E-71	241	KDP operon transcriptional regulatory protein KdpE
+GCA_988139945.1	1161	Q55D85	38.200	0.983	0.909	1.114E-144	476	Cycloartenol synthase
+GCA_988139945.1	1162	Q465Z7	26.100	0.869	0.806	1.237E-13	77	Digeranylgeranylglycerophospholipid reductase
+GCA_988139945.1	1163	Q59051	25.200	0.810	0.867	7.965E-26	116	Uncharacterized protease MJ1657
+GCA_988139945.1	1167	O34758	33.900	0.850	0.942	2.536E-41	162	Endolytic murein transglycosylase
+GCA_988139945.1	1372	P77968	40.400	0.807	0.985	5.493E-44	164	Superoxide dismutase [Fe]
+GCA_988139945.1	1810	Q8PU60	36.100	0.780	0.593	3.646E-12	66	F(420)H(2) dehydrogenase subunit I
+GCA_988139945.1	1811	Q8U0Z6	37.800	0.983	0.869	2.269E-73	255	Membrane-bound hydrogenase subunit alpha
+GCA_988139945.1	1813	Q8U0Z8	50.700	0.912	0.802	2.484E-44	160	Probable membrane-bound hydrogenase subunit mbhJ
+GCA_988139945.1	2181	Q8TS34	81.500	0.970	0.974	0.000E+00	1245	Catalase-peroxidase
+GCA_988139945.1	2327	Q8U194	50.000	0.964	0.971	7.779E-84	281	Sulfide dehydrogenase subunit beta
+GCA_988139945.1	2328	Q8U195	51.000	0.982	0.958	2.701E-129	422	Sulfide dehydrogenase subunit alpha
+GCA_988139945.1	3446	Q96XT4	47.900	0.865	0.862	4.136E-66	230	2-oxoacid:ferredoxin oxidoreductase 2, subunit beta
+GCA_988139945.1	3447	P72578	29.900	0.977	0.968	3.182E-68	248	2-oxoacid:ferredoxin oxidoreductase subunit alpha
+GCA_988140185.1	317	P94535	27.700	0.961	0.917	2.275E-39	160	Glycolate oxidase subunit GlcD
+GCA_988140185.1	552	Q8U0Z8	52.200	0.912	0.802	2.727E-45	163	Probable membrane-bound hydrogenase subunit mbhJ
+GCA_988140185.1	554	Q8U0Z6	38.600	0.983	0.869	1.865E-74	258	Membrane-bound hydrogenase subunit alpha
+GCA_988140185.1	556	Q6DF30	38.900	0.985	0.994	6.879E-64	226	Trans-1,2-dihydrobenzene-1,2-diol dehydrogenase
+GCA_988140185.1	562	Q55D85	36.100	0.976	0.872	4.653E-129	429	Cycloartenol synthase
+GCA_988140185.1	563	A0QRI8	31.700	0.809	0.763	9.045E-16	84	Menaquinone reductase
+GCA_988140185.1	564	Q59051	27.200	0.810	0.867	1.624E-28	124	Uncharacterized protease MJ1657
+GCA_988140185.1	566	P50513	41.500	0.885	0.940	3.780E-55	201	Ribosomal large subunit pseudouridine synthase D
+GCA_988140185.1	567	Q59835	32.700	0.859	0.937	2.917E-14	75	Lipoprotein signal peptidase
+GCA_988140185.1	568	Q8TWS9	35.000	0.953	0.970	2.640E-25	111	Digeranylgeranylglyceryl phosphate synthase
+GCA_988140185.1	838	Q8U194	53.300	0.964	0.971	1.448E-86	289	Sulfide dehydrogenase subunit beta
+GCA_988140185.1	839	Q8U195	50.800	0.960	0.970	2.580E-131	428	Sulfide dehydrogenase subunit alpha
+GCA_988140185.1	910	Q11SZ7	36.300	0.631	0.654	6.317E-21	98	Protoheme IX farnesyltransferase
+GCA_988140185.1	911	P08306	29.600	0.582	0.691	1.659E-24	109	Cytochrome c oxidase subunit 2
+GCA_988140185.1	913	Q9AEL8	30.800	0.935	0.868	2.694E-15	78	Cytochrome c oxidase subunit 3
+GCA_988140185.1	914	P98005	41.200	0.952	0.664	1.332E-131	433	Cytochrome c oxidase polypeptide I+III
+GCA_988140185.1	917	O52792	31.300	0.838	0.891	3.859E-33	136	4-hydroxymandelate oxidase
+GCA_988140185.1	918	Q59977	42.400	0.987	0.940	5.429E-93	313	Citrate synthase
+GCA_988140185.1	920	Q1RHI5	44.500	1.000	1.000	3.032E-96	323	Dihydrolipoyllysine-residue succinyltransferase component of 2-oxoglutarate dehydrogenase complex
+GCA_988140185.1	1163	P0A2F5	60.300	0.979	0.979	1.181E-72	244	Superoxide dismutase [Fe]
+GCA_988140185.1	1177	Q50570	21.100	0.898	0.914	2.850E-16	84	F420-dependent formate dehydrogenase subunit beta
+GCA_988140185.1	1982	Q9YA11	45.500	0.878	0.846	9.496E-65	226	2-oxoacid:ferredoxin oxidoreductase 1, subunit beta
+GCA_988140185.1	1983	P72578	30.900	0.979	0.968	1.635E-66	243	2-oxoacid:ferredoxin oxidoreductase subunit alpha
+GCA_988140185.1	2412	Q74BE1	83.100	0.984	0.989	0.000E+00	1271	Catalase-peroxidase

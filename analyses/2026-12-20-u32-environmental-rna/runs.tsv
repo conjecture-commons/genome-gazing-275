@@ -1,0 +1,6 @@
+site	run	project	sample	alias	pairs	md5_1	md5_2	sra_sha256	source_1	source_2
+Zodletone	SRR13391604	PRJNA690107	SAMN17243794	Evening	28771015	100d86d57e2c89f4fe04720c6a845a09	7cb704c643e69f894ed00a73e4c77909		https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR133/004/SRR13391604/SRR13391604_1.fastq.gz	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR133/004/SRR13391604/SRR13391604_2.fastq.gz
+Zodletone	SRR13391605	PRJNA690107	SAMN17243793	Afternoon	23044161	fd90bd0a63add9539ecf52c329c2b69c	2d068a1b74ed5a847f266e10955450dd		https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR133/005/SRR13391605/SRR13391605_1.fastq.gz	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR133/005/SRR13391605/SRR13391605_2.fastq.gz
+Zodletone	SRR13391606	PRJNA690107	SAMN17243792	Morning	22058067	96c616cfb35765b536d34686a7fb8c12	eab2f626bad5e68c9950b347ec1ebe36		https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR133/006/SRR13391606/SRR13391606_1.fastq.gz	https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR133/006/SRR13391606/SRR13391606_2.fastq.gz
+Rantoul	SRR11414101	PRJNA615037	SAMN14444949	RAcontrol2	9483438			95057a7556f04e6e62e28a3a1dc108d8d658bc4b60780d148f139412b300cc9d	https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR11414101/SRR11414101	
+Rantoul	SRR11414102	PRJNA615037	SAMN14444948	RAcontrol1	9786781			3cd4a2acccda46fdce0db22fb58638745bfdd27bbfefb4334f167bbe87876a90	https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR11414102/SRR11414102	

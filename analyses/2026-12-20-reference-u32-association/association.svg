@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="410" viewBox="0 0 900 410" role="img" aria-labelledby="title desc">
+<title id="title">A reference-like U32 is more common when a conventional epoxidase is undetected</title>
+<desc id="desc">The upper comparison includes all species representatives. The lower comparison is limited to those with a U32 match. Linkage requires the two genes on the same assembled fragment.</desc>
+<rect width="900" height="410" fill="#fbfaf6"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#182e35">
+<text x="28" y="35" font-size="23" font-weight="bold">How often does the reference-like U32 occur?</text>
+<text x="28" y="60" font-size="17" fill="#405c63">All species representatives with a candidate sterol cyclase</text>
+<text x="28" y="99" font-size="18">Epoxidase undetected</text>
+<rect x="240" y="81" width="465" height="22" fill="#e4e8e6"/>
+<rect x="240" y="81" width="426.250" height="22" fill="#086e68"/>
+<text x="726" y="99" font-size="18" font-weight="bold">33/36   (91.7%)</text>
+<text x="28" y="139" font-size="18">Epoxidase detected</text>
+<rect x="240" y="121" width="465" height="22" fill="#e4e8e6"/>
+<rect x="240" y="121" width="29.524" height="22" fill="#925226"/>
+<text x="726" y="139" font-size="18" font-weight="bold">12/189   (6.3%)</text>
+<text x="28" y="217" font-size="23" font-weight="bold">How often is U32 within six gene positions of the cyclase?</text>
+<text x="28" y="242" font-size="17" fill="#405c63">Highest-scoring cyclase in each representative with a U32 match</text>
+<text x="28" y="281" font-size="18">Epoxidase undetected</text>
+<rect x="240" y="263" width="465" height="22" fill="#e4e8e6"/>
+<rect x="240" y="263" width="366.364" height="22" fill="#086e68"/>
+<text x="726" y="281" font-size="18" font-weight="bold">26/33   (78.8%)</text>
+<text x="28" y="321" font-size="18">Epoxidase detected</text>
+<rect x="240" y="303" width="465" height="22" fill="#e4e8e6"/>
+<rect x="240" y="303" width="38.750" height="22" fill="#925226"/>
+<text x="726" y="321" font-size="18" font-weight="bold">1/12   (8.3%)</text>
+<path d="M28 180H872" stroke="#bdccca"/>
+<text x="28" y="380" font-size="16" fill="#405c63">Other top hits lay on separate fragments. Counting any qualifying cyclase adds one linked pair.</text>
+</g></svg>

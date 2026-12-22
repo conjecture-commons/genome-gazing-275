@@ -1,0 +1,6 @@
+# Python 3.12. The fold comparison adds tmtools to the association environment.
+biopython==1.89
+numpy==2.5.5
+pyfamsa==0.7.0
+scoring-matrices==0.3.5
+tmtools==0.3.0

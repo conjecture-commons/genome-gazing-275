@@ -1,0 +1,7 @@
+bond	position	atoms	bond_A	nearest_Fe_B_A	nearest_Fe_C_A
+1	terminal	C51-C53	1.267	13.408	29.324
+2	internal	C55-C57	1.322	9.675	25.074
+3	internal	C61-C59	1.314	8.775	22.915
+4	internal	C60-C62	1.299	5.493	19.255
+5	internal	C58-C56	1.314	4.461	19.631
+6	terminal	C54-C52	1.315	6.626	20.563

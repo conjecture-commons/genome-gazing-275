@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420" role="img" aria-labelledby="title desc">
+<title id="title">In one model an internal squalene double bond lies closest to iron</title>
+<desc id="desc">Double bonds in order along squalene. Sterol synthesis requires epoxidation at one of the two ends. The distance to iron cannot establish catalysis.</desc>
+<rect width="900" height="420" fill="#fbfaf6"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#182e35">
+<text x="28" y="36" font-size="23" font-weight="bold">Which squalene double bond lies closest to iron?</text>
+<text x="28" y="63" font-size="17" fill="#405c63">Nearest carbon to an iron in the first predicted cluster, in ångströms (Å)</text>
+<path d="M225 101V348" stroke="#d6dddb"/>
+<text x="225" y="94" text-anchor="middle" font-size="15" fill="#405c63">0</text>
+<path d="M339 101V348" stroke="#d6dddb"/>
+<text x="339" y="94" text-anchor="middle" font-size="15" fill="#405c63">3</text>
+<path d="M453 101V348" stroke="#d6dddb"/>
+<text x="453" y="94" text-anchor="middle" font-size="15" fill="#405c63">6</text>
+<path d="M567 101V348" stroke="#d6dddb"/>
+<text x="567" y="94" text-anchor="middle" font-size="15" fill="#405c63">9</text>
+<path d="M681 101V348" stroke="#d6dddb"/>
+<text x="681" y="94" text-anchor="middle" font-size="15" fill="#405c63">12</text>
+<path d="M795 101V348" stroke="#d6dddb"/>
+<text x="795" y="94" text-anchor="middle" font-size="15" fill="#405c63">15</text>
+<text x="28" y="129" font-size="18" fill="#086e68">Bond 1 · End</text>
+<path d="M225 123H734.50" stroke="#086e68" stroke-width="4"/>
+<circle cx="734.50" cy="123" r="7" fill="#086e68"/>
+<text x="750.50" y="129" font-weight="bold" font-size="17">13.408</text>
+<text x="28" y="169" font-size="18" fill="#5c657c">Bond 2 · Internal</text>
+<path d="M225 163H592.65" stroke="#5c657c" stroke-width="4"/>
+<circle cx="592.65" cy="163" r="7" fill="#5c657c"/>
+<text x="608.65" y="169" font-weight="bold" font-size="17">9.675</text>
+<text x="28" y="209" font-size="18" fill="#5c657c">Bond 3 · Internal</text>
+<path d="M225 203H558.45" stroke="#5c657c" stroke-width="4"/>
+<circle cx="558.45" cy="203" r="7" fill="#5c657c"/>
+<text x="574.45" y="209" font-weight="bold" font-size="17">8.775</text>
+<text x="28" y="249" font-size="18" fill="#5c657c">Bond 4 · Internal</text>
+<path d="M225 243H433.73" stroke="#5c657c" stroke-width="4"/>
+<circle cx="433.73" cy="243" r="7" fill="#5c657c"/>
+<text x="449.73" y="249" font-weight="bold" font-size="17">5.493</text>
+<text x="28" y="289" font-size="18" fill="#5c657c">Bond 5 · Internal</text>
+<path d="M225 283H394.52" stroke="#5c657c" stroke-width="4"/>
+<circle cx="394.52" cy="283" r="7" fill="#5c657c"/>
+<text x="410.52" y="289" font-weight="bold" font-size="17">4.461</text>
+<text x="28" y="329" font-size="18" fill="#086e68">Bond 6 · End</text>
+<path d="M225 323H476.79" stroke="#086e68" stroke-width="4"/>
+<circle cx="476.79" cy="323" r="7" fill="#086e68"/>
+<text x="492.79" y="329" font-weight="bold" font-size="17">6.626</text>
+<text x="28" y="376" font-size="17">Sterol ring formation requires the epoxide at an end of squalene.</text>
+<text x="28" y="400" font-size="16" fill="#405c63">One Boltz-2 pose. The position of iron alone cannot identify the reacting atoms.</text>
+</g></svg>

@@ -1,0 +1,5 @@
+[project]
+name = "reference-u32-association"
+version = "1.0.0"
+requires-python = ">=3.11,<3.15"
+dependencies = ["pyhmmer==0.12.3", "pyrodigal==3.7.1", "pyfamsa==0.7.0", "biopython==1.89"]

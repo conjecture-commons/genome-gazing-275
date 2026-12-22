@@ -1,0 +1,46 @@
+contig	start	end	strand	ref	name	matched	aligned	idpct
+OZ532112.1	2329405	2330908	-1	NR_137400.1	Chitinispirillum alkaliphilum strain ACht6-1 16S ribosomal RNA, partial sequence	1342	1512	88.76
+OZ532112.1	2329405	2330908	-1	NR_118276.1	Plasticicumulans lactativorans strain YD 16S ribosomal RNA, partial sequence	1046	1277	81.91
+OZ532112.1	2329405	2330908	-1	NR_116407.1	Methylogaea oryzae strain E10 16S ribosomal RNA, partial sequence	1046	1278	81.85
+OZ532112.1	2329405	2330908	-1	NR_041306.1	Syntrophorhabdus aromaticivorans UI 16S ribosomal RNA, partial sequence	1147	1407	81.52
+OZ532112.1	2329405	2330908	-1	NR_043709.1	Geoalkalibacter ferrihydriticus strain Z-0531 16S ribosomal RNA, partial sequence	1084	1336	81.14
+OZ532112.1	2329405	2330908	-1	NR_102497.1	Rhodanobacter denitrificans strain 2APBS1 16S ribosomal RNA, partial sequence	1040	1284	81.0
+OZ532112.1	2329405	2330908	-1	NR_134038.1	Fulvimonas yonginensis strain 5GHs31-2 16S ribosomal RNA, partial sequence	1035	1279	80.92
+OZ532112.1	2329405	2330908	-1	NR_175549.1	Dyella telluris strain G9 16S ribosomal RNA, partial sequence	1038	1283	80.9
+OZ532112.1	2329405	2330908	-1	NR_118103.1	Metallibacterium scheffleri strain DKE6 16S ribosomal RNA, partial sequence	1035	1280	80.86
+OZ532112.1	2329405	2330908	-1	NR_042434.1	Rhodanobacter spathiphylli B39 16S ribosomal RNA, partial sequence	1037	1285	80.7
+OZ532112.1	2329405	2330908	-1	NR_044128.1	Rhodanobacter terrae strain GP18-1 16S ribosomal RNA, partial sequence	1036	1286	80.56
+OZ532112.1	2329405	2330908	-1	NR_156913.1	Calorithrix insularis strain KR 16S ribosomal RNA, partial sequence	1149	1429	80.41
+OZ532112.1	2329405	2330908	-1	NR_025465.1	Fulvimonas soli strain LMG 19981 16S ribosomal RNA, partial sequence	1032	1284	80.37
+OZ532112.1	2329405	2330908	-1	NR_181720.1	Desulfovulcanus ferrireducens strain Ax17 16S ribosomal RNA, partial sequence	1104	1375	80.29
+OZ532112.1	2329405	2330908	-1	NR_026407.1	Desulfuromonas thiophila strain NZ27 16S ribosomal RNA, partial sequence	1131	1410	80.21
+OZ532108.1	826637	828140	1	NR_137400.1	Chitinispirillum alkaliphilum strain ACht6-1 16S ribosomal RNA, partial sequence	1332	1514	87.98
+OZ532108.1	826637	828140	1	NR_041306.1	Syntrophorhabdus aromaticivorans UI 16S ribosomal RNA, partial sequence	1143	1407	81.24
+OZ532108.1	826637	828140	1	NR_116407.1	Methylogaea oryzae strain E10 16S ribosomal RNA, partial sequence	1037	1277	81.21
+OZ532108.1	826637	828140	1	NR_118276.1	Plasticicumulans lactativorans strain YD 16S ribosomal RNA, partial sequence	1037	1279	81.08
+OZ532108.1	826637	828140	1	NR_181720.1	Desulfovulcanus ferrireducens strain Ax17 16S ribosomal RNA, partial sequence	1096	1353	81.01
+OZ532108.1	826637	828140	1	NR_102497.1	Rhodanobacter denitrificans strain 2APBS1 16S ribosomal RNA, partial sequence	1037	1283	80.83
+OZ532108.1	826637	828140	1	NR_118103.1	Metallibacterium scheffleri strain DKE6 16S ribosomal RNA, partial sequence	1021	1265	80.71
+OZ532108.1	826637	828140	1	NR_042434.1	Rhodanobacter spathiphylli B39 16S ribosomal RNA, partial sequence	1035	1283	80.67
+OZ532108.1	826637	828140	1	NR_175549.1	Dyella telluris strain G9 16S ribosomal RNA, partial sequence	1032	1281	80.56
+OZ532108.1	826637	828140	1	NR_134038.1	Fulvimonas yonginensis strain 5GHs31-2 16S ribosomal RNA, partial sequence	1028	1276	80.56
+OZ532108.1	826637	828140	1	NR_044128.1	Rhodanobacter terrae strain GP18-1 16S ribosomal RNA, partial sequence	1034	1286	80.4
+OZ532108.1	826637	828140	1	NR_178508.1	Syntrophotalea acetylenivorans strain SFB93 16S ribosomal RNA, partial sequence	1139	1418	80.32
+OZ532108.1	826637	828140	1	NR_025465.1	Fulvimonas soli strain LMG 19981 16S ribosomal RNA, partial sequence	1029	1283	80.2
+OZ532108.1	826637	828140	1	NR_156913.1	Calorithrix insularis strain KR 16S ribosomal RNA, partial sequence	1147	1432	80.1
+OZ532108.1	826637	828140	1	NR_044591.1	Desulfonauticus autotrophicus DSM 4206 16S ribosomal RNA, partial sequence	1217	1520	80.07
+OZ532074.1	2258018	2259521	-1	NR_137400.1	Chitinispirillum alkaliphilum strain ACht6-1 16S ribosomal RNA, partial sequence	1330	1513	87.9
+OZ532074.1	2258018	2259521	-1	NR_118276.1	Plasticicumulans lactativorans strain YD 16S ribosomal RNA, partial sequence	1038	1279	81.16
+OZ532074.1	2258018	2259521	-1	NR_116407.1	Methylogaea oryzae strain E10 16S ribosomal RNA, partial sequence	1034	1276	81.03
+OZ532074.1	2258018	2259521	-1	NR_041306.1	Syntrophorhabdus aromaticivorans UI 16S ribosomal RNA, partial sequence	1140	1407	81.02
+OZ532074.1	2258018	2259521	-1	NR_102497.1	Rhodanobacter denitrificans strain 2APBS1 16S ribosomal RNA, partial sequence	1038	1283	80.9
+OZ532074.1	2258018	2259521	-1	NR_181720.1	Desulfovulcanus ferrireducens strain Ax17 16S ribosomal RNA, partial sequence	1112	1376	80.81
+OZ532074.1	2258018	2259521	-1	NR_042434.1	Rhodanobacter spathiphylli B39 16S ribosomal RNA, partial sequence	1036	1283	80.75
+OZ532074.1	2258018	2259521	-1	NR_175549.1	Dyella telluris strain G9 16S ribosomal RNA, partial sequence	1033	1281	80.64
+OZ532074.1	2258018	2259521	-1	NR_134038.1	Fulvimonas yonginensis strain 5GHs31-2 16S ribosomal RNA, partial sequence	1029	1276	80.64
+OZ532074.1	2258018	2259521	-1	NR_118103.1	Metallibacterium scheffleri strain DKE6 16S ribosomal RNA, partial sequence	1019	1264	80.62
+OZ532074.1	2258018	2259521	-1	NR_044128.1	Rhodanobacter terrae strain GP18-1 16S ribosomal RNA, partial sequence	1035	1286	80.48
+OZ532074.1	2258018	2259521	-1	NR_156913.1	Calorithrix insularis strain KR 16S ribosomal RNA, partial sequence	1152	1432	80.45
+OZ532074.1	2258018	2259521	-1	NR_044591.1	Desulfonauticus autotrophicus DSM 4206 16S ribosomal RNA, partial sequence	1221	1520	80.33
+OZ532074.1	2258018	2259521	-1	NR_025465.1	Fulvimonas soli strain LMG 19981 16S ribosomal RNA, partial sequence	1030	1283	80.28
+OZ532074.1	2258018	2259521	-1	NR_178508.1	Syntrophotalea acetylenivorans strain SFB93 16S ribosomal RNA, partial sequence	1136	1417	80.17

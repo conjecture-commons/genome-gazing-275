@@ -32,7 +32,7 @@ These are listed on the catalog page as follow-ups. Anyone testing one should op
 
 ## State of play
 
-The genomic association is strongest for a particular group of U32 proteins. Whether any of these bacteria make a sterol without oxygen remains open. The genome and structure findings are **proposed**. The RNA result is **inconclusive**.
+The genomic association is strongest for a particular group of U32 proteins, and it is weaker than it first looked: assemblies now exist that carry that U32, a cyclase and a conventional epoxidase candidate together on one contig. Whether any of these bacteria make a sterol without oxygen remains open. Every finding here is **proposed** except the RNA result, which is **inconclusive**.
 
 - The [genome screen](findings/2026-12-18-epoxidase-free-cyclase-screen.md) found candidate sterol cyclases in 1,274 of 26,092 assemblies. In 240 of those assemblies it found no recognizable conventional squalene epoxidase. Incomplete assemblies and divergent enzymes could account for some apparent absences.
 - The [family-wide tree](findings/2026-12-18-u32-polyphyletic.md) placed the sampled U32 proteins on several branches. After the cyclase length filter, the family occurred in 78.2% of assemblies without a detectable conventional epoxidase and 46.2% of those with one. For comparison, 56.2% of assemblies without a detectable cyclase contained a U32.
@@ -47,6 +47,17 @@ The links below point to the submitted versions so the methods, code and evidenc
 - [Community RNA](https://github.com/conjecture-commons/genome-gazing-275/blob/a152927880fc58db2ff6de712cb47c47456b0057/findings/2026-12-20-u32-environmental-rna.md) ([#16](https://github.com/conjecture-commons/genome-gazing-275/pull/16)). At Zodletone Spring, four pairs of reads matched U32 and three matched a candidate cyclase. They covered short regions. No pair passed the filters for either gene in the Rantoul controls. These data cannot establish coordinated expression.
 
 The [reference correction](https://github.com/conjecture-commons/genome-gazing-275/pull/14) documents the 425-residue translation and one sequence that appeared under two labels in the original tree. These changes leave the main question open.
+
+### Wider searches for the enzymes themselves (21 December)
+
+- [Epoxidase–cyclase fusions](findings/2026-12-21-epoxidase-cyclase-fusions.md). Among 189 species representatives with both enzyme signatures, the best cyclase carried an epoxidase domain in 4 of 12 with a close U32 match and 26 of 177 without one, and no member of the broader U32 family was detectable in ten of those 26. The fusion does not require a detectable U32.
+- [Wetland cyclases](findings/2026-12-21-wetland-cyclases.md). Nine Danish and Swedish assemblies carry closely related cyclases with DTTAE in place of the DCTAE the first screen required. All nine carry a close U32, in eight the two genes are adjacent or one gene apart, and none had a qualifying conventional epoxidase hit. The motif requirement had been hiding them.
+
+### Gene linkage and locus history (24 December)
+
+- [Three Danish bins carry all three genes together](findings/2026-12-24-fen1118-linked-locus.md). Bins from two soil samples place the U32, a cyclase and a conventional epoxidase candidate on one continuous contig, in intervals of 8,231, 8,022 and 8,267 bases with no ambiguous bases and all on one strand. A close U32 is therefore compatible with a conventional epoxidase candidate in the same pathway region, so proximity to a cyclase is on its own a weak argument for replacement. The contigs have not been checked against raw reads.
+- [Fragment sharing in the dual carriers](findings/2026-12-24-u32-epoxidase-fragment-sharing.md). In the twelve species representatives carrying both a close U32 and an epoxidase hit, the two genes never share an assembled fragment. Fragmentation and binning can each mislead in opposite directions, so this neither shows nor excludes coexistence in one organism.
+- [What the linked neighbour is](findings/2026-12-24-linked-synthase-annotation.md). The gene beside the Danish epoxidase groups with a characterized cyanobacterial squalene synthase and is best annotated a putative squalene synthase. In a close relative lacking all three genes, the protein that looked like a remnant of the locus is instead a probable carotenoid-pathway gene, and the locus has no clean deletion boundary.
 
 - **Claimed tests:** see the [open claim issues](../../issues?q=is%3Aissue+is%3Aopen+label%3Aclaim).
 - **Grants:** none known.

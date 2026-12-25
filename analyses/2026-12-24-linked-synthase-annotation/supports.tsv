@@ -1,0 +1,5 @@
+tree	tips	sites	linked	linked_plus_BAC	linked_plus_BAC_plus_c15_25	SQS_SSL_branch	composition_failures	final_correlation
+wide	61	314	100	absent	98	99	18	0.996
+strict	61	289	100	absent	96	99	17	0.998
+focus	42	301	100	82	77	100	15	0.998
+simple	37	315	100	98	NA	100	6	0.999

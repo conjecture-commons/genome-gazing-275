@@ -1,0 +1,2 @@
+run	contig	window_start	window_end	reads_spanning_window	reads_matching_assembly	reads_missing_a_base	reads_with_an_extra_base	median_net_length_difference
+ERR11594399	GCA_963796685.1|CAWCMR010000008.1	304940	305010	27	4	21	2	-1

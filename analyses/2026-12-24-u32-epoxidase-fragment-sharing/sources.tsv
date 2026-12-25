@@ -1,0 +1,7 @@
+acc	bin	sample	place	date	source	parent_ids_if_reported
+GCA_003136095.1	20120700_E3M	SAMN08179765	Sweden: Stordalen Mire	2012-07-20	permafrost active layer soil	
+GCA_003155595.1	20120700_E2X	SAMN08179731	Sweden: Stordalen Mire	2012-07-20	permafrost active layer soil	
+GCA_050014215.1	ASM5001421v1	SAMN40287672	USA: SPRUCE facilities, Balsam, Minnesota	2016-06	Peat samples collected from the inside of the SPRUCE enclosures	
+GCA_963849735.1	MFD04752.bin.1.7	SAMEA114818770	Denmark	2021-10-22	soil	
+GCA_964491625.1	binchicken_co50_418	SAMEA117372061	USA	2017-08-29	rhizosphere metagenome	SAMN10350570,SAMN10350767
+GCA_964616265.1	binchicken_co50_413	SAMEA117372040	USA	2017-08-29	rhizosphere metagenome	SAMN10350570,SAMN10350767

@@ -1,0 +1,9 @@
+# Python 3.12. Family search, alignment, tree inference and locus comparison.
+biopython==1.89
+pyrodigal==3.7.1
+pyhmmer==0.12.3
+pyfamsa==0.7.0
+# External tools, not installed by pip:
+#   MMseqs2 32b48e93affa7df07b0c4331cff06cac1741716e
+#   IQ-TREE 2.4.0
+#   minimap2 2.31-r1302

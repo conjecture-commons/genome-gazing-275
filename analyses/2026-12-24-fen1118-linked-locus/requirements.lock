@@ -6,3 +6,4 @@ pyfamsa==0.7.0
 # External binaries, not installed by pip:
 #   MMseqs2 32b48e93affa7df07b0c4331cff06cac1741716e
 #   IQ-TREE 2.4.0
+#   SRA Toolkit 3.4.1 and minimap2 2.31-r1302, for the read check

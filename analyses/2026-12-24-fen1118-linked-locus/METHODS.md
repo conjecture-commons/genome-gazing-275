@@ -39,14 +39,65 @@ The full background tree groups GCA_963723955.1, a sediment bin with no focal ca
 
 ## Raw reads
 
-The contigs here have not been checked against raw reads. The parent samples were sequenced on Oxford Nanopore PromethION, so single molecules can in principle span an 8 kb locus: [ERR11571143](https://www.ebi.ac.uk/ena/browser/view/ERR11571143) for MFD02416 and [ERR11594399](https://www.ebi.ac.uk/ena/browser/view/ERR11594399) for MFD05502, found through the `sample derived from` field of each bin's ENA sample record. Each bin sample records its parent there; the bin samples themselves have no read runs attached.
+The contigs were checked against the reads of their parent samples. The bin samples themselves
+have no read runs attached; each names its parent in the ENA `sample derived from` field, which
+gives [ERR11571143](https://www.ebi.ac.uk/ena/browser/view/ERR11571143) for MFD02416 and
+[ERR11594399](https://www.ebi.ac.uk/ena/browser/view/ERR11594399) for MFD05502. Both are Oxford
+Nanopore PromethION: 39,679,836 and 24,525,166 reads, 148.5 and 131.7 Gbp, mean lengths 3.74 and
+5.37 kb. Archives are 136,827,721,215 and 120,857,574,437 bytes, with SHA-256 written beside them
+at run time.
 
-The runs are 146 GB and 129 GB, with mean read lengths near 3.7 kb and 5.4 kb. Measured on 2026-12-24, the ENA FTP path served about 1.2 MB/s while the AWS Open Data mirror served about 83 MB/s, so plan on the latter.
+Measured on 24 December 2026, the ENA FTP path served about 1.2 MB/s while the AWS Open Data
+mirror served about 83 MB/s. Use the mirror. Reads are streamed from `fasterq-dump` (SRA Toolkit
+3.4.1) straight into the mapper, so no FASTQ is written.
 
 ```sh
 for run in ERR11571143 ERR11594399; do
   curl -fsSL -o "$run.sra" "https://sra-pub-run-odp.s3.amazonaws.com/sra/$run/$run"
 done
+bash rc_map.sh MFD02416 ERR11571143      # minimap2 2.31 -cx map-ont -t 12 --secondary=no --cs
+bash rc_map.sh MFD05502 ERR11594399
+python3 rc_targets.py                    # intervals.tsv: 3 loci, 12 matched controls
+python3 rc_spans.py                      # spans.tsv, indel.tsv
+python3 rc_pairs.py                      # pairs.tsv
+python3 rc_correct.py                    # correction.tsv; needs Biopython
 ```
 
-Map each run against its own bins only, as in the [fragment-sharing analysis](../2026-12-24-u32-epoxidase-fragment-sharing/METHODS.md), but with minimap2 `map-ont` rather than short-read settings. Reads spanning the whole interval, not read pairs, are the observation to look for. Other community genomes can still compete for mappings, so a locus confirmed this way is confirmed for the assembly, not attributed to an organism.
+Each run is mapped against its own sample's bins only, so related community sequence can pile
+onto them: **a locus confirmed this way is confirmed for its assembly, not attributed to an
+organism.** Alignments are kept at MAPQ 20 or more and gap-compressed identity 0.80 or more.
+
+**Controls are the point.** [rc_targets.py](rc_targets.py) places four windows per contig of the
+same length as that contig's locus, at even spacing, excluding the locus with a 5 kb pad and the
+contig ends with a 20 kb pad. Without them a spanning count cannot distinguish a supported locus
+from a library whose reads are simply long or short — and in this case the controls showed the
+obvious measure was useless. Whole-interval spanning reads, counted with a 500-base margin at
+each end, are 1, 0 and 4 at the loci against 0 to 4 in the controls, because mean read lengths of
+3.7 and 5.4 kb rarely reach across 8 kb plus margin. [spans.tsv](spans.tsv) reports them anyway,
+so that the record shows which measure failed.
+
+What an assembly error would change is whether one molecule carries two adjacent genes.
+[rc_pairs.py](rc_pairs.py) counts a read for a pair when it overlaps at least 150 bases of each
+gene, so the molecule covers both rather than merely reaching between them; see
+[pairs.tsv](pairs.tsv).
+
+### The frame break
+
+[rc_context.py](rc_context.py) and [rc_frame.py](rc_frame.py) examine the window before any read
+is mapped. **No homopolymer run of four or more sits at the junction** — the nearest is `GGGG`
+twenty bases away — which is what makes the question decidable, since single-base indels inside
+homopolymers are the nanopore failure mode and a break sitting in one could not be settled by
+these reads. Deleting any single base between 304,995 and 305,000 extends the longest plus-strand
+reading from 403 to 470 codons.
+
+[rc_spans.py](rc_spans.py) then reads the `cs` difference string of every read crossing
+304,940-305,010 and classifies it; see [indel.tsv](indel.tsv). [rc_correct.py](rc_correct.py)
+takes the most-called deletion, applies it, translates, and aligns the result to the sister bin's
+epoxidase with Biopython local alignment, BLOSUM62, gap costs 11 and 1, identity excluding gaps;
+see [correction.tsv](correction.tsv). The reads place the deletion at three adjacent positions
+inside a `CAGCAG` repeat, which is where aligners place indels ambiguously, so **only the
+direction is supported, not the coordinate.**
+
+The assemblies were themselves built from these reads with a long-read pipeline, so the
+discrepancy is a consensus or polishing error rather than independent contradiction. The reads
+outvote the assembly 21 to 4, and that is the whole of the argument.

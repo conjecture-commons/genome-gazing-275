@@ -1,0 +1,2 @@
+contig	disputed_position	assembly_base	reads_calling_deletion	assembly_protein_aa	corrected_protein_aa	sister_protein_aa	identity_to_sister_pct	paired_residues
+GCA_963796685.1|CAWCMR010000008.1	304967	A	6	260	343	452	89.5	343

@@ -1,0 +1,9 @@
+alignment	pattern	n
+OSC	AB_CD	127
+OSC	AC_BD	2
+OSC	AD_BC	12
+OSC	tie	3
+U	AB_CD	140
+U	AD_BC	4
+core	AC_BD	128
+core	AD_BC	16

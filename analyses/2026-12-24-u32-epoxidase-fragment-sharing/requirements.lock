@@ -1,0 +1,8 @@
+# Python 3.12. Rescan, read mapping and the exact-word junction search.
+biopython==1.89
+pyrodigal==3.7.1
+pyhmmer==0.12.3
+mappy==2.31
+# External tools, not installed by pip:
+#   SRA Toolkit 3.4.1
+#   minimap2 2.31-r1302
